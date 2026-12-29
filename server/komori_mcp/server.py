@@ -41,7 +41,7 @@ from komori_mcp.client import KomoriApiError, KomoriClient, KomoriResult
 logger = logging.getLogger(__name__)
 
 INSTRUCTIONS = (
-    "Komori is a Japan-equities disclosure research tool. Every result carries a standing "
+    "Komori is Japanese company intelligence: an ontology of Japanese companies. Every result carries a standing "
     "notice: this is a research aid, not financial advice. Present findings as things to go "
     "look at — what changed, what a company said, what a filing shows — never as a "
     "recommendation. No buy/sell language, no bear cases on individual names. "
