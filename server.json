@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.komori/komori",
   "title": "Komori",
-  "description": "Japan-equities disclosure research: EDINET filings, TDnet disclosures, 変遷 threads, themes.",
+  "description": "Japanese company intelligence: an ontology of Japanese companies, with EDINET filings, TDnet disclosures, 変遷 threads and themes.",
   "version": "0.3.0",
   "websiteUrl": "https://komori.app",
   "repository": {

@@ -2,7 +2,7 @@
 
 [![skills.sh](https://skills.sh/b/hone-systems/komori-mcp)](https://skills.sh/hone-systems/komori-mcp)
 
-Japan-equities disclosure research over the Model Context Protocol — filings, 変遷 (narrative
+Japanese company intelligence over the Model Context Protocol: an ontology of Japanese companies — filings, 変遷 (narrative
 threads tracked across a company's filing history), scenario trees, and semantic search over what
 a company actually wrote, not just its headlines. Built on the [Komori external API](https://api.komori.app/v1)
 (`GET /v1/openapi.json` for the full contract).

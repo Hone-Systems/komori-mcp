@@ -3,7 +3,7 @@ name: komori
 description: Research Japanese-listed companies (TSE / 東証) from their primary disclosures with the Komori MCP server or REST API — EDINET filings (有価証券報告書, 四半期報告書), TDnet disclosures (決算短信, 適時開示), 変遷 narrative threads that track a commitment across years of filings, filing analyses, scenario trees, themes, news, and semantic search over filing text. Use when the user asks about a Japanese stock, a 4-digit TSE ticker, a Japanese company's filings or guidance, what changed in a disclosure, or wants a claim checked against what the company actually wrote.
 ---
 
-# Komori — Japan-equities disclosure research
+# Komori — Japanese company intelligence
 
 [Komori](https://komori.app) reads every EDINET filing and TDnet disclosure from Japanese-listed
 companies and turns them into structured, citable research: what the company said, when it said

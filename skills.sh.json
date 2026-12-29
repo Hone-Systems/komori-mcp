@@ -4,7 +4,7 @@
   "groupings": [
     {
       "title": "Start here",
-      "description": "Connect to Komori and pick the right tool for a Japan-equities question.",
+      "description": "Connect to Komori and pick the right tool for a question about a Japanese company.",
       "skills": [
         "komori"
       ]
